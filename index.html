@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMCDruga</title>
+    <link rel="stylesheet" href="../static/style.css" />
+</head>
+<body>
+
+    <!-- Formulário de entrada -->
+    <div id="calc-view">
+        <form id="imc-form">
+            <h3 id="titulo_logo">IMCDrugaJS</h3>
+            <div id="div_logo">
+                <img src="../static/assets/Logo_druga.png" alt="Logo IMCDruga" id="logo_madruga">
+                <p id="nome_logo">"Só não te dou outra porque...minha vózinha era bodybuilder."</p>
+            </div>
+
+            <label for="altura_number" id="label_entrada_dados1">Digite sua altura(m):</label>
+            <input type="text" id="altura_number" name="altura_number" placeholder="Insira aqui sua altura" />
+
+            <label for="peso_number" id="label_entrada_dados2">Digite seu peso(kg):</label>
+            <input type="text" id="peso_number" name="peso_number" placeholder="Insira aqui seu peso" />
+
+            <div id="div_botton">
+                <input type="button" id="entrada_dados_botton" value="Calcular" onclick="calcularIMC()">
+            </div>
+        </form>
+    </div>
+
+    <!-- Resultado -->
+    <div id="imc_calc" style="display: none;">
+        <div id="frase__madruga"></div>
+
+        <div>
+            <img id="imagem__madruga" src="" alt="Imagem do seu madruga" />
+        </div>
+
+        <div id="resultado__imc"></div>
+
+        <div id="calcular_novamente">
+            <a id="cacular_novamente_botton" onclick="voltarCalc()">Calcular Novamente</a>
+        </div>
+    </div>
+
+    <script src="./static/script.js"></script>
+</body>
+</html>
