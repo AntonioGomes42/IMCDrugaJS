@@ -9,7 +9,7 @@ function calcularIMC() {
 
     if (!isNumber(alturaRaw) || !isNumber(pesoRaw)) {
         showResult(
-            '/static/assets/invalido.gif',
+            './static/assets/invalido.gif',
             '"Eu sabia que você era idiota, mas não a nível executivo!"',
             'Por favor, insira dígitos válidos.',
             true
@@ -22,7 +22,7 @@ function calcularIMC() {
 
     if (n1 <= 0 || n2 <= 0) {
         showResult(
-            '/static/assets/invalido.gif',
+            './static/assets/invalido.gif',
             '"Eu sabia que você era idiota, mas não a nível executivo!"',
             'Por favor, insira dígitos válidos.',
             true
@@ -35,28 +35,28 @@ function calcularIMC() {
     if (imc > 0 && imc < 18.5) {
         const val = imc < 1 ? String(imc) : imc.toFixed(2);
         showResult(
-            '/static/assets/magro.gif',
+            './static/assets/magro.gif',
             '"Quando a fome aperta, a vergonha afrouxa..."',
             'o peso abaixo do ideal! Seu imc é: ' + val + ' .',
             false
         );
     } else if (imc >= 18.5 && imc <= 24.9) {
         showResult(
-            '/static/assets/normal.gif',
+            './static/assets/normal.gif',
             '"Sou pobre, porém honrado!"',
             'o peso ideal! Seu imc é: ' + imc.toFixed(2) + ' .',
             false
         );
     } else if (imc > 24.9 && imc <= 600) {
         showResult(
-            '/static/assets/gordo.gif',
+            './static/assets/gordo.gif',
             '"Sou um homem de muita barriga senhor sorte."',
             'o peso acima do ideal! Seu imc é: ' + imc.toFixed(2) + ' .',
             false
         );
     } else {
         showResult(
-            '/static/assets/invalido.gif',
+            './static/assets/invalido.gif',
             '"Eu sabia que você era idiota, mas não a nível executivo!"',
             'Por favor, insira dígitos válidos.',
             true
